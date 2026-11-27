@@ -1,8 +1,8 @@
 # Violet
 
-**ES** — Tema negro y violeta para Kino, en teléfono y Android TV, inspirado en HBO Max: negro profundo con degradado azul-violeta, acento violeta `#6A3DE8`, botones con degradado, brillo suave al enfocar, héroe enmarcado, riel flotante y un logo propio (aro con punto de acento). Proyecto independiente y no oficial, sin relación con HBO ni con Warner Bros. Discovery.
+**ES** — Tema negro y violeta para Kino, en teléfono y Android TV, inspirado en HBO Max: negro profundo con degradado azul-violeta, acento violeta `#7B4DFF`, botones con degradado, brillo suave al enfocar, héroe enmarcado, riel flotante y un logo propio (aro con punto de acento). Proyecto independiente y no oficial, sin relación con HBO ni con Warner Bros. Discovery.
 
-**EN** — A black-and-violet Kino theme for phone and Android TV, HBO Max-inspired: deep black with a blue-violet gradient, `#6A3DE8` violet accent, gradient buttons, a soft glow on focus, a framed hero, a floating rail and its own logo (ring with an accent dot). Independent, unofficial project, not affiliated with HBO or Warner Bros. Discovery.
+**EN** — A black-and-violet Kino theme for phone and Android TV, HBO Max-inspired: deep black with a blue-violet gradient, `#7B4DFF` violet accent, gradient buttons, a soft glow on focus, a framed hero, a floating rail and its own logo (ring with an accent dot). Independent, unofficial project, not affiliated with HBO or Warner Bros. Discovery.
 
 ## Instalar / Install
 

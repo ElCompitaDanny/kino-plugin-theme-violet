@@ -1,7 +1,7 @@
 {
   "id": "theme-violet",
   "name": "Violet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -19,23 +19,23 @@
         "en": "Violet"
       },
       "colors": {
-        "accent": "#6A3DE8",
+        "accent": "#7B4DFF",
         "onAccent": "#FFFFFF",
         "background": "#050508",
-        "surface": "#16161F",
-        "surfaceHigh": "#2A2A38",
+        "surface": "#12121A",
+        "surfaceHigh": "#232331",
         "textPrimary": "#FFFFFF",
         "textSecondary": "#B3B3B3",
-        "focus": "#6A3DE8",
+        "focus": "#7B4DFF",
         "onFocus": "#FFFFFF",
-        "outline": "#4A4A66",
+        "outline": "#444460",
         "railPanel": "#0A0A1C",
         "scrim": "#000000",
         "border": "#33334A",
         "success": "#46D369",
         "warning": "#F5C518",
-        "error": "#FF4D5A",
-        "favorite": "#B79CFF"
+        "error": "#D32F2F",
+        "favorite": "#7B4DFF"
       },
       "background": {
         "type": "gradient",
@@ -88,10 +88,10 @@
       "adjustable": {
         "colors.accent": {
           "swatches": [
-            "#6A3DE8",
-            "#5B3CF0",
-            "#8A2BE2",
-            "#2B5BFF"
+            "#7B4DFF",
+            "#8050FF",
+            "#A53FD6",
+            "#2F6BFF"
           ]
         },
         "shape.cardRadius": {
@@ -153,10 +153,10 @@
           },
           "stroke": {
             "width": 1.5,
-            "color": "#6A3DE8"
+            "color": "#7B4DFF"
           },
           "glow": {
-            "color": "#6A3DE8",
+            "color": "#7B4DFF",
             "radius": 10,
             "alpha": 0.4
           }
@@ -173,7 +173,7 @@
         },
         "card": {
           "glow": {
-            "color": "#6A3DE8",
+            "color": "#7B4DFF",
             "radius": 8,
             "alpha": 0.16
           }
@@ -184,7 +184,7 @@
             "color": "#FFFFFF"
           },
           "glow": {
-            "color": "#6A3DE8",
+            "color": "#7B4DFF",
             "radius": 12,
             "alpha": 0.32
           }
@@ -195,7 +195,7 @@
             "color": "#FFFFFF"
           },
           "glow": {
-            "color": "#6A3DE8",
+            "color": "#7B4DFF",
             "radius": 8,
             "alpha": 0.25
           }
@@ -211,7 +211,7 @@
             "type": "gradient",
             "colors": [
               "#9B7BFF",
-              "#6A3DE8"
+              "#7B4DFF"
             ],
             "angle": 0
           }
@@ -244,10 +244,10 @@
             },
             "stroke": {
               "width": 1.5,
-              "color": "#6A3DE8"
+              "color": "#7B4DFF"
             },
             "glow": {
-              "color": "#6A3DE8",
+              "color": "#7B4DFF",
               "radius": 10,
               "alpha": 0.4
             }
@@ -264,7 +264,7 @@
               "color": "#FFFFFF"
             },
             "glow": {
-              "color": "#6A3DE8",
+              "color": "#7B4DFF",
               "radius": 12,
               "alpha": 0.32
             }
@@ -313,7 +313,7 @@
           },
           "card": {
             "glow": {
-              "color": "#6A3DE8",
+              "color": "#7B4DFF",
               "radius": 6,
               "alpha": 0.1
             }
@@ -323,7 +323,7 @@
               "type": "gradient",
               "colors": [
                 "#9B7BFF",
-                "#6A3DE8"
+                "#7B4DFF"
               ],
               "angle": 0
             }
