@@ -1,11 +1,11 @@
 {
   "id": "theme-violet",
   "name": "Violet",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Violet: tema rediseñado inspirado en HBO Max (fondo negro cósmico y azul cobalto-violeta profundo, acentos púrpura real #6E3AFF, foco con halo violeta y logotipo kino max con el clásico anillo O). No oficial. / Violet: redesigned theme inspired by HBO Max (cosmic black and deep cobalt-violet gradient, royal purple #6E3AFF accents, violet focus halo and kino max wordmark with the classic O-ring). Unofficial.",
+  "description": "Violet: tema rediseñado inspirado en HBO Max (fondo negro cósmico y azul cobalto-violeta profundo, acentos púrpura #7B4DFF, foco con halo violeta y logotipo kino max con el clásico anillo O). No oficial. / Violet: redesigned theme inspired by HBO Max (cosmic black and deep cobalt-violet gradient, purple #7B4DFF accents, violet focus halo and kino max wordmark with the classic O-ring). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,15 +19,15 @@
         "en": "Violet"
       },
       "colors": {
-        "accent": "#6E3AFF",
+        "accent": "#7B4DFF",
         "onAccent": "#FFFFFF",
         "background": "#070612",
         "surface": "#121024",
         "surfaceHigh": "#211E3B",
         "textPrimary": "#FFFFFF",
         "textSecondary": "#B8B5CC",
-        "focus": "#F3EEFF",
-        "onFocus": "#070612",
+        "focus": "#7B4DFF",
+        "onFocus": "#FFFFFF",
         "outline": "#484270",
         "railPanel": "#0A081A",
         "scrim": "#030208",
@@ -35,7 +35,7 @@
         "success": "#46D369",
         "warning": "#F5C518",
         "error": "#E5484D",
-        "favorite": "#9D6BFF"
+        "favorite": "#7B4DFF"
       },
       "background": {
         "type": "gradient",
@@ -88,10 +88,10 @@
       "adjustable": {
         "colors.accent": {
           "swatches": [
-            "#6E3AFF",
             "#7B4DFF",
-            "#5822B4",
-            "#2F5BFF"
+            "#8050FF",
+            "#A53FD6",
+            "#2F6BFF"
           ]
         },
         "shape.cardRadius": {
