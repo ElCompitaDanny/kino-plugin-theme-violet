@@ -1,11 +1,11 @@
 {
   "id": "theme-violet",
   "name": "Violet",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Violet: un tema negro y violeta para Kino (degradado azul-violeta, brillo suave al enfocar, héroe enmarcado, riel flotante y logo propio). Inspirado en HBO Max, no oficial. / A black-and-violet Kino theme (blue-violet gradient, soft focus glow, framed hero, floating rail and its own logo). HBO Max-inspired, unofficial.",
+  "description": "Violet: tema rediseñado inspirado en HBO Max (fondo negro cósmico y azul cobalto-violeta profundo, acentos púrpura real #6E3AFF, foco con halo violeta y logotipo kino max con el clásico anillo O). No oficial. / Violet: redesigned theme inspired by HBO Max (cosmic black and deep cobalt-violet gradient, royal purple #6E3AFF accents, violet focus halo and kino max wordmark with the classic O-ring). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,40 +19,40 @@
         "en": "Violet"
       },
       "colors": {
-        "accent": "#7B4DFF",
+        "accent": "#6E3AFF",
         "onAccent": "#FFFFFF",
-        "background": "#050508",
-        "surface": "#12121A",
-        "surfaceHigh": "#232331",
+        "background": "#070612",
+        "surface": "#121024",
+        "surfaceHigh": "#211E3B",
         "textPrimary": "#FFFFFF",
-        "textSecondary": "#B3B3B3",
-        "focus": "#7B4DFF",
-        "onFocus": "#FFFFFF",
-        "outline": "#444460",
-        "railPanel": "#0A0A1C",
-        "scrim": "#000000",
-        "border": "#33334A",
+        "textSecondary": "#B8B5CC",
+        "focus": "#F3EEFF",
+        "onFocus": "#070612",
+        "outline": "#484270",
+        "railPanel": "#0A081A",
+        "scrim": "#030208",
+        "border": "#2D284D",
         "success": "#46D369",
         "warning": "#F5C518",
-        "error": "#D32F2F",
-        "favorite": "#7B4DFF"
+        "error": "#E5484D",
+        "favorite": "#9D6BFF"
       },
       "background": {
         "type": "gradient",
         "colors": [
-          "#050508",
-          "#0A0A1C",
-          "#1A1240"
+          "#060510",
+          "#0D0B26",
+          "#1E144D"
         ],
-        "angle": 180
+        "angle": 165
       },
       "shape": {
         "cardRadius": 12,
         "channelRadius": 12,
-        "buttonRadius": 8,
-        "chipRadius": 18,
-        "dialogRadius": 16,
-        "inputRadius": 8,
+        "buttonRadius": 22,
+        "chipRadius": 20,
+        "dialogRadius": 18,
+        "inputRadius": 10,
         "dialogBorder": 1,
         "menuBorder": 1,
         "headerBorder": 1,
@@ -63,23 +63,23 @@
       },
       "typography": {
         "scale": 1.0,
-        "titleScale": 1.08,
+        "titleScale": 1.07,
         "bodyScale": 1.0
       },
       "elevation": {
-        "cardShadow": 0.35,
-        "dialogShadow": 0.55,
-        "heroScrim": 0.82
+        "cardShadow": 0.42,
+        "dialogShadow": 0.65,
+        "heroScrim": 0.85
       },
       "motion": {
-        "focusZoom": 1.08,
+        "focusZoom": 1.07,
         "crossfadeMs": 220,
         "heroDrift": "on"
       },
       "player": {
         "buttonScale": 1.0,
-        "playButtonScale": 1.12,
-        "seekBarScale": 1.2,
+        "playButtonScale": 1.14,
+        "seekBarScale": 1.15,
         "labelScale": 1.0,
         "buttonShape": "rounded"
       },
@@ -88,10 +88,10 @@
       "adjustable": {
         "colors.accent": {
           "swatches": [
+            "#6E3AFF",
             "#7B4DFF",
-            "#8050FF",
-            "#A53FD6",
-            "#2F6BFF"
+            "#5822B4",
+            "#2F5BFF"
           ]
         },
         "shape.cardRadius": {
@@ -105,7 +105,7 @@
         "background": true
       },
       "style": {
-        "gloss": 0.32
+        "gloss": 0.36
       },
       "layout": {
         "hero": "framed",
@@ -116,102 +116,174 @@
           "fill": {
             "type": "gradient",
             "colors": [
-              "#7B4DFF",
-              "#4B2BD0"
+              "#8758FF",
+              "#5E2CE6"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1.5,
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#C7B0FF",
+                "#7B4DFF"
+              ],
+              "angle": 135
+            }
+          }
+        },
+        "buttonGhost": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#221F3D",
+              "#141226"
             ],
             "angle": 180
           },
           "stroke": {
             "width": 1,
-            "color": "#B79CFF"
-          }
-        },
-        "buttonGhost": {
-          "fill": {
-            "type": "solid",
-            "color": "#1E1E2C"
-          },
-          "stroke": {
-            "width": 1,
-            "color": "#555570"
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#5D558F",
+                "#2E294D"
+              ],
+              "angle": 135
+            }
           }
         },
         "iconButton": {
           "fill": {
-            "type": "solid",
-            "color": "#1E1E2C"
+            "type": "gradient",
+            "colors": [
+              "#221F3D",
+              "#141226"
+            ],
+            "angle": 180
           },
           "stroke": {
             "width": 1,
-            "color": "#555570"
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#5D558F",
+                "#2E294D"
+              ],
+              "angle": 135
+            }
           }
         },
         "navActive": {
           "fill": {
-            "type": "solid",
-            "color": "#1C1445"
+            "type": "gradient",
+            "colors": [
+              "#2D1F66",
+              "#19113D"
+            ],
+            "angle": 180
           },
           "stroke": {
             "width": 1.5,
-            "color": "#7B4DFF"
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#D6C4FF",
+                "#7B4DFF"
+              ],
+              "angle": 135
+            }
           },
           "glow": {
-            "color": "#7B4DFF",
-            "radius": 10,
-            "alpha": 0.4
+            "color": "#8758FF",
+            "radius": 16,
+            "alpha": 0.45
           }
         },
         "rail": {
           "fill": {
-            "type": "solid",
-            "color": "#0A0A1C"
+            "type": "gradient",
+            "colors": [
+              "#110E29",
+              "#080717"
+            ],
+            "angle": 180
           },
           "stroke": {
             "width": 1,
-            "color": "#4A4A66"
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#473F78",
+                "#1C1838"
+              ],
+              "angle": 135
+            }
           }
         },
         "card": {
           "glow": {
-            "color": "#7B4DFF",
-            "radius": 8,
-            "alpha": 0.16
+            "color": "#05040D",
+            "radius": 10,
+            "alpha": 0.35
           }
         },
         "cardFocus": {
           "stroke": {
-            "width": 2,
-            "color": "#FFFFFF"
+            "width": 2.5,
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#FFFFFF",
+                "#B99CFF"
+              ],
+              "angle": 135
+            }
           },
           "glow": {
             "color": "#7B4DFF",
-            "radius": 12,
-            "alpha": 0.32
+            "radius": 22,
+            "alpha": 0.5
           }
         },
         "focus": {
           "stroke": {
             "width": 2,
-            "color": "#FFFFFF"
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#FFFFFF",
+                "#B99CFF"
+              ],
+              "angle": 135
+            }
           },
           "glow": {
             "color": "#7B4DFF",
-            "radius": 8,
-            "alpha": 0.25
+            "radius": 16,
+            "alpha": 0.42
           }
         },
         "hero": {
           "stroke": {
             "width": 1,
-            "color": "#2A2350"
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#6A52BD",
+                "#181336"
+              ],
+              "angle": 135
+            }
           }
         },
         "progress": {
           "fill": {
             "type": "gradient",
             "colors": [
-              "#9B7BFF",
-              "#7B4DFF"
+              "#B594FF",
+              "#6E3AFF"
             ],
             "angle": 0
           }
@@ -229,44 +301,80 @@
         "surfaces": {
           "rail": {
             "fill": {
-              "type": "solid",
-              "color": "#0A0A1C"
+              "type": "gradient",
+              "colors": [
+                "#110E29",
+                "#080717"
+              ],
+              "angle": 180
             },
             "stroke": {
               "width": 1,
-              "color": "#4A4A66"
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#473F78",
+                  "#1C1838"
+                ],
+                "angle": 135
+              }
             }
           },
           "navActive": {
             "fill": {
-              "type": "solid",
-              "color": "#1C1445"
+              "type": "gradient",
+              "colors": [
+                "#2D1F66",
+                "#19113D"
+              ],
+              "angle": 180
             },
             "stroke": {
               "width": 1.5,
-              "color": "#7B4DFF"
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#D6C4FF",
+                  "#7B4DFF"
+                ],
+                "angle": 135
+              }
             },
             "glow": {
-              "color": "#7B4DFF",
-              "radius": 10,
-              "alpha": 0.4
+              "color": "#8758FF",
+              "radius": 16,
+              "alpha": 0.45
             }
           },
           "hero": {
             "stroke": {
               "width": 1,
-              "color": "#2A2350"
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#6A52BD",
+                  "#181336"
+                ],
+                "angle": 135
+              }
             }
           },
           "cardFocus": {
             "stroke": {
-              "width": 2,
-              "color": "#FFFFFF"
+              "width": 2.5,
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#FFFFFF",
+                  "#B99CFF"
+                ],
+                "angle": 135
+              }
             },
             "glow": {
               "color": "#7B4DFF",
-              "radius": 12,
-              "alpha": 0.32
+              "radius": 22,
+              "alpha": 0.5
             }
           }
         }
@@ -274,56 +382,85 @@
       "phone": {
         "shape": {
           "cardRadius": 14,
-          "buttonRadius": 10
+          "buttonRadius": 22
         },
         "surfaces": {
           "button": {
             "fill": {
               "type": "gradient",
               "colors": [
-                "#7B4DFF",
-                "#4B2BD0"
+                "#8758FF",
+                "#5E2CE6"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#C7B0FF",
+                  "#7B4DFF"
+                ],
+                "angle": 135
+              }
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#221F3D",
+                "#141226"
               ],
               "angle": 180
             },
             "stroke": {
               "width": 1,
-              "color": "#B79CFF"
-            }
-          },
-          "buttonGhost": {
-            "fill": {
-              "type": "solid",
-              "color": "#1E1E2C"
-            },
-            "stroke": {
-              "width": 1,
-              "color": "#555570"
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#5D558F",
+                  "#2E294D"
+                ],
+                "angle": 135
+              }
             }
           },
           "iconButton": {
             "fill": {
-              "type": "solid",
-              "color": "#1E1E2C"
+              "type": "gradient",
+              "colors": [
+                "#221F3D",
+                "#141226"
+              ],
+              "angle": 180
             },
             "stroke": {
               "width": 1,
-              "color": "#555570"
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#5D558F",
+                  "#2E294D"
+                ],
+                "angle": 135
+              }
             }
           },
           "card": {
             "glow": {
-              "color": "#7B4DFF",
-              "radius": 6,
-              "alpha": 0.1
+              "color": "#05040D",
+              "radius": 8,
+              "alpha": 0.3
             }
           },
           "progress": {
             "fill": {
               "type": "gradient",
               "colors": [
-                "#9B7BFF",
-                "#7B4DFF"
+                "#B594FF",
+                "#6E3AFF"
               ],
               "angle": 0
             }
@@ -333,20 +470,28 @@
       "logo": {
         "wordmark": {
           "size": [
-            268,
+            264,
             80
           ],
           "paths": [
             {
-              "d": "M 10 15 L 21 15 L 21 37 L 41 15 L 55 15 L 34 40 L 57 65 L 43 65 L 26 46 L 21 51 L 21 65 L 10 65 Z M 68 15 L 79 15 L 79 65 L 68 65 Z M 92 15 L 104 15 L 116 46 L 116 15 L 127 15 L 127 65 L 115 65 L 103 34 L 103 65 L 92 65 Z M 191.0 40.0 Q 191.0 50.4 183.7 57.7 Q 176.4 65.0 166.0 65.0 Q 155.6 65.0 148.3 57.7 Q 141.0 50.4 141.0 40.0 Q 141.0 29.6 148.3 22.3 Q 155.6 15.0 166.0 15.0 Q 176.4 15.0 183.7 22.3 Q 191.0 29.6 191.0 40.0 Z M 181.0 40.0 Q 181.0 33.8 176.6 29.4 Q 172.2 25.0 166.0 25.0 Q 159.8 25.0 155.4 29.4 Q 151.0 33.8 151.0 40.0 Q 151.0 46.2 155.4 50.6 Q 159.8 55.0 166.0 55.0 Q 172.2 55.0 176.6 50.6 Q 181.0 46.2 181.0 40.0 Z",
+              "d": "M 10 16 H 20 V 62 H 10 Z M 46 28 H 34 L 20 43 L 26 49 Z M 28 41 L 48 62 H 35 L 22 47 Z M 56 28 H 66 V 62 H 56 Z M 61 13 Q 66 13 66 18 Q 66 23 61 23 Q 56 23 56 18 Q 56 13 61 13 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 174.0 40.0 Q 174.0 43.3 171.7 45.7 Q 169.3 48.0 166.0 48.0 Q 162.7 48.0 160.3 45.7 Q 158.0 43.3 158.0 40.0 Q 158.0 36.7 160.3 34.3 Q 162.7 32.0 166.0 32.0 Q 169.3 32.0 171.7 34.3 Q 174.0 36.7 174.0 40.0 Z",
+              "d": "M 76 62 V 28 H 86 V 32 Q 91 27 99 27 Q 112 27 112 41 V 62 H 102 V 42 Q 102 35 94 35 Q 86 35 86 43 V 62 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 140 27 Q 158 27 158 45 Q 158 63 140 63 Q 122 63 122 45 Q 122 27 140 27 Z M 140 36 Q 131 36 131 45 Q 131 54 140 54 Q 149 54 149 45 Q 149 36 140 36 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 140 40 Q 145 40 145 45 Q 145 50 140 50 Q 135 50 135 45 Q 135 40 140 40 Z M 188 27 H 236 Q 254 27 254 45 Q 254 63 236 63 H 188 Q 170 63 170 45 Q 170 27 188 27 Z",
               "fill": "accent"
             },
             {
-              "d": "M 200 12 L 226 12 L 226 19 L 217 19 L 217 36 L 209 36 L 209 19 L 200 19 Z M 229 12 L 237 12 L 243 28 L 249 12 L 257 12 L 247 36 L 239 36 Z",
+              "d": "M 180 52 V 38 H 184 V 40 L 188 38 L 192 40 L 196 38 L 201 40 V 52 H 197 V 42 L 193 41 V 52 H 189 V 41 L 184 42 V 52 Z M 206 42 Q 206 38 213 38 Q 220 38 220 43 V 52 H 216 V 50 Q 213 52 210 52 Q 205 52 205 48 Q 205 44 212 44 H 216 V 43 Q 216 41 213 41 Q 210 41 210 42 Z M 225 38 H 230 L 234 43 L 238 38 H 243 L 237 45 L 243 52 H 238 L 234 47 L 230 52 H 225 L 231 45 Z",
               "fill": "textPrimary"
             }
           ]
@@ -358,11 +503,11 @@
           ],
           "paths": [
             {
-              "d": "M 62.0 32.0 Q 62.0 44.4 53.2 53.2 Q 44.4 62.0 32.0 62.0 Q 19.6 62.0 10.8 53.2 Q 2.0 44.4 2.0 32.0 Q 2.0 19.6 10.8 10.8 Q 19.6 2.0 32.0 2.0 Q 44.4 2.0 53.2 10.8 Q 62.0 19.6 62.0 32.0 Z M 54.0 32.0 Q 54.0 22.9 47.6 16.4 Q 41.1 10.0 32.0 10.0 Q 22.9 10.0 16.4 16.4 Q 10.0 22.9 10.0 32.0 Q 10.0 41.1 16.4 47.6 Q 22.9 54.0 32.0 54.0 Q 41.1 54.0 47.6 47.6 Q 54.0 41.1 54.0 32.0 Z",
+              "d": "M 32 6 Q 58 6 58 32 Q 58 58 32 58 Q 6 58 6 32 Q 6 6 32 6 Z M 32 18 Q 18 18 18 32 Q 18 46 32 46 Q 46 46 46 32 Q 46 18 32 18 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 46.0 32.0 Q 46.0 37.8 41.9 41.9 Q 37.8 46.0 32.0 46.0 Q 26.2 46.0 22.1 41.9 Q 18.0 37.8 18.0 32.0 Q 18.0 26.2 22.1 22.1 Q 26.2 18.0 32.0 18.0 Q 37.8 18.0 41.9 22.1 Q 46.0 26.2 46.0 32.0 Z",
+              "d": "M 32 24 Q 40 24 40 32 Q 40 40 32 40 Q 24 40 24 32 Q 24 24 32 24 Z",
               "fill": "accent"
             }
           ]
