@@ -1,11 +1,11 @@
 {
   "id": "theme-violet",
   "name": "Violet",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Violet: tema rediseñado inspirado en HBO Max (fondo negro cósmico y azul cobalto-violeta profundo, acentos púrpura #7B4DFF, foco con halo violeta y logotipo kino max con el clásico anillo O). No oficial. / Violet: redesigned theme inspired by HBO Max (cosmic black and deep cobalt-violet gradient, purple #7B4DFF accents, violet focus halo and kino max wordmark with the classic O-ring). Unofficial.",
+  "description": "Violet: tema negro cósmico y violeta profundo inspirado en HBO Max con acentos púrpura #7B4DFF, foco luminoso y logotipo kino max con el clásico anillo bullseye. No oficial. / Violet: deep cosmic-violet theme inspired by HBO Max with #7B4DFF purple accents and kino max bullseye logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -35,7 +35,7 @@
         "success": "#46D369",
         "warning": "#F5C518",
         "error": "#E5484D",
-        "favorite": "#7B4DFF"
+        "favorite": "#9B7BFF"
       },
       "background": {
         "type": "gradient",
@@ -86,14 +86,6 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
-        "colors.accent": {
-          "swatches": [
-            "#7B4DFF",
-            "#8050FF",
-            "#A53FD6",
-            "#2F6BFF"
-          ]
-        },
         "shape.cardRadius": {
           "min": 6,
           "max": 18
@@ -252,6 +244,17 @@
               "alpha": 0.45
             }
           },
+          "focus": {
+            "stroke": {
+              "width": 2,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#7B4DFF",
+              "radius": 14,
+              "alpha": 0.38
+            }
+          },
           "hero": {
             "stroke": {
               "width": 1,
@@ -333,29 +336,33 @@
       "logo": {
         "wordmark": {
           "size": [
-            264,
-            80
+            288,
+            74
           ],
           "paths": [
             {
-              "d": "M 10 16 H 20 V 62 H 10 Z M 46 28 H 34 L 20 43 L 26 49 Z M 28 41 L 48 62 H 35 L 22 47 Z M 56 28 H 66 V 62 H 56 Z M 61 13 Q 66 13 66 18 Q 66 23 61 23 Q 56 23 56 18 Q 56 13 61 13 Z",
+              "d": "M 10 14 H 21.5 V 36.5 L 36.5 23 H 49.5 L 33 38 L 50.5 58 H 37.5 L 21.5 40.5 V 58 H 10 Z M 56.5 23 H 67.5 V 58 H 56.5 Z M 62 9.5 Q 68 9.5 68 15 Q 68 20.5 62 20.5 Q 56 20.5 56 15 Q 56 9.5 62 9.5 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 76 62 V 28 H 86 V 32 Q 91 27 99 27 Q 112 27 112 41 V 62 H 102 V 42 Q 102 35 94 35 Q 86 35 86 43 V 62 Z",
+              "d": "M 77 58 V 23 H 87.5 V 27.5 Q 92.5 22 101 22 Q 114.5 22 114.5 36.5 V 58 H 103.5 V 38 Q 103.5 31 95.5 31 Q 88 31 88 38.5 V 58 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 140 27 Q 158 27 158 45 Q 158 63 140 63 Q 122 63 122 45 Q 122 27 140 27 Z M 140 36 Q 131 36 131 45 Q 131 54 140 54 Q 149 54 149 45 Q 149 36 140 36 Z",
+              "d": "M 141 22 Q 160 22 160 40.5 Q 160 59 141 59 Q 122 59 122 40.5 Q 122 22 141 22 Z M 141 31 Q 131.5 31 131.5 40.5 Q 131.5 50 141 50 Q 150.5 50 150.5 40.5 Q 150.5 31 141 31 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 140 40 Q 145 40 145 45 Q 145 50 140 50 Q 135 50 135 45 Q 135 40 140 40 Z M 188 27 H 236 Q 254 27 254 45 Q 254 63 236 63 H 188 Q 170 63 170 45 Q 170 27 188 27 Z",
-              "fill": "accent"
+              "d": "M 141 35.2 Q 146.3 35.2 146.3 40.5 Q 146.3 45.8 141 45.8 Q 135.7 45.8 135.7 40.5 Q 135.7 35.2 141 35.2 Z",
+              "fill": "#8758FF"
             },
             {
-              "d": "M 180 52 V 38 H 184 V 40 L 188 38 L 192 40 L 196 38 L 201 40 V 52 H 197 V 42 L 193 41 V 52 H 189 V 41 L 184 42 V 52 Z M 206 42 Q 206 38 213 38 Q 220 38 220 43 V 52 H 216 V 50 Q 213 52 210 52 Q 205 52 205 48 Q 205 44 212 44 H 216 V 43 Q 216 41 213 41 Q 210 41 210 42 Z M 225 38 H 230 L 234 43 L 238 38 H 243 L 237 45 L 243 52 H 238 L 234 47 L 230 52 H 225 L 231 45 Z",
-              "fill": "textPrimary"
+              "d": "M 171 58 V 27 H 178.5 V 30.5 Q 182 26.5 187.5 26.5 Q 193.5 26.5 196 31 Q 200 26.5 206 26.5 Q 215 26.5 215 37 V 58 H 207.5 V 38.5 Q 207.5 33 203 33 Q 198.5 33 197 38.5 V 58 H 189.5 V 38.5 Q 189.5 33 185 33 Q 180.5 33 178.5 38.5 V 58 Z M 234 26.5 Q 246 26.5 246 38 V 58 H 239 V 54.5 Q 235.5 58.5 230 58.5 Q 221.5 58.5 221.5 49.5 Q 221.5 40.5 231.5 40.5 H 238.5 V 38.5 Q 238.5 33 233 33 Q 228.5 33 227 36.5 L 221 34 Q 223.5 26.5 234 26.5 Z M 233.5 46 Q 228.5 46 228.5 49.5 Q 228.5 53 233 53 Q 238.5 53 238.5 48 V 46 Z",
+              "fill": "#C7B0FF"
+            },
+            {
+              "d": "M 251 27 H 259.5 L 265.5 36.5 L 271.5 27 H 280 L 270 42 L 280.5 58 H 272 L 265.5 47.5 L 259 58 H 250.5 L 261 42 Z",
+              "fill": "#C7B0FF"
             }
           ]
         },
@@ -366,12 +373,12 @@
           ],
           "paths": [
             {
-              "d": "M 32 6 Q 58 6 58 32 Q 58 58 32 58 Q 6 58 6 32 Q 6 6 32 6 Z M 32 18 Q 18 18 18 32 Q 18 46 32 46 Q 46 46 46 32 Q 46 18 32 18 Z",
+              "d": "M 32 7 Q 57 7 57 32 Q 57 57 32 57 Q 7 57 7 32 Q 7 7 32 7 Z M 32 19 Q 19 19 19 32 Q 19 45 32 45 Q 45 45 45 32 Q 45 19 32 19 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 32 24 Q 40 24 40 32 Q 40 40 32 40 Q 24 40 24 32 Q 24 24 32 24 Z",
-              "fill": "accent"
+              "d": "M 32 24.5 Q 39.5 24.5 39.5 32 Q 39.5 39.5 32 39.5 Q 24.5 39.5 24.5 32 Q 24.5 24.5 32 24.5 Z",
+              "fill": "#8758FF"
             }
           ]
         }
