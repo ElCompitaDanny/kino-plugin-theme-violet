@@ -1,11 +1,11 @@
 {
   "id": "theme-violet",
   "name": "Violet",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Violet: tema negro cósmico y violeta profundo inspirado en HBO Max con acentos púrpura #6E3FF3, foco luminoso y logotipo kino max con el clásico anillo bullseye. No oficial. / Violet: deep cosmic-violet theme inspired by HBO Max with purple accents and kino max bullseye logo. Unofficial.",
+  "description": "Violet: tema negro cósmico y violeta profundo inspirado en HBO Max con acentos púrpura #7B4DFF, foco luminoso y logotipo kino max con el clásico anillo bullseye. No oficial. / Violet: deep cosmic-violet theme inspired by HBO Max with #7B4DFF purple accents and kino max bullseye logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,7 +19,7 @@
         "en": "Violet"
       },
       "colors": {
-        "accent": "#6E3FF3",
+        "accent": "#7B4DFF",
         "onAccent": "#FFFFFF",
         "background": "#070612",
         "surface": "#121024",
@@ -86,14 +86,6 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
-        "colors.accent": {
-          "swatches": [
-            "#6E3FF3",
-            "#6234E8",
-            "#582BE0",
-            "#6930C3"
-          ]
-        },
         "shape.cardRadius": {
           "min": 6,
           "max": 18
@@ -180,13 +172,13 @@
         },
         "cardFocus": {
           "stroke": {
-            "width": 2.5,
+            "width": 2,
             "color": "#FFFFFF"
           },
           "glow": {
-            "color": "#8758FF",
+            "color": "#7B4DFF",
             "radius": 18,
-            "alpha": 0.48
+            "alpha": 0.45
           }
         },
         "focus": {
@@ -195,15 +187,15 @@
             "color": "#FFFFFF"
           },
           "glow": {
-            "color": "#8758FF",
+            "color": "#7B4DFF",
             "radius": 14,
-            "alpha": 0.4
+            "alpha": 0.38
           }
         },
         "hero": {
           "stroke": {
             "width": 1.5,
-            "color": "#6852BA"
+            "color": "#5E4BA8"
           }
         },
         "progress": {
@@ -282,26 +274,26 @@
               "color": "#FFFFFF"
             },
             "glow": {
-              "color": "#8758FF",
+              "color": "#7B4DFF",
               "radius": 14,
-              "alpha": 0.4
+              "alpha": 0.38
             }
           },
           "hero": {
             "stroke": {
               "width": 1.5,
-              "color": "#6852BA"
+              "color": "#5E4BA8"
             }
           },
           "cardFocus": {
             "stroke": {
-              "width": 2.5,
+              "width": 2,
               "color": "#FFFFFF"
             },
             "glow": {
-              "color": "#8758FF",
+              "color": "#7B4DFF",
               "radius": 18,
-              "alpha": 0.48
+              "alpha": 0.45
             }
           }
         }
